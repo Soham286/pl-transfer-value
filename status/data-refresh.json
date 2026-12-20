@@ -1,13 +1,13 @@
 {
   "status": "success",
   "source": "davidcariboo/player-scores",
-  "last_checked_utc": "2026-12-19T15:57:07Z",
-  "last_checked_pacific": "2026-12-19T07:57:07-08:00",
+  "last_checked_utc": "2026-12-20T16:12:52Z",
+  "last_checked_pacific": "2026-12-20T08:12:52-08:00",
   "dataset_changed": false,
   "model_retrained": false,
   "dataset_snapshot_sha256": "49f3d0cfe4211f9cc749c294d635127c12bbb64c158be14c1ad705a8ad5f92d2",
   "workflow_event": "schedule",
-  "workflow_run_number": 112,
-  "workflow_run_url": "https://github.com/Soham286/pl-transfer-value/actions/runs/50507784401",
-  "checked_commit": "6b9d007ef1f3128ea1e280354656314d65e66a17"
+  "workflow_run_number": 113,
+  "workflow_run_url": "https://github.com/Soham286/pl-transfer-value/actions/runs/50648560934",
+  "checked_commit": "8798b6f8db79206beda496f5be3ebb334e2360fe"
 }
